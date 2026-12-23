@@ -2,8 +2,8 @@ from pathlib import Path
 
 
 review = (
-    "As your basil, I give you full marks for organization and none for watering; "
-    "the rest of the team is alphabetized above the stove."
+    "As your bonsai, I've given your twelve-page self-assessment "
+    'the same "light trim" you gave me; please find enclosed one staple.'
 )
 entry = Path("/output/entry.txt")
 entry.write_text(review, encoding="utf-8")

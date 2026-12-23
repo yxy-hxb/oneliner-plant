@@ -1,10 +1,10 @@
-# Full Marks for Organization
+# A Light Trim
 
 [![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
 [![rank](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/yxy-hxb/oneliner-plant/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/leaderboard)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/yxy-hxb/oneliner-plant/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
 
-A basil plant on the kitchen windowsill gives its owner an annual appraisal for [Your Houseplant Writes Your Performance Review](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f).
+A bonsai returns its owner’s annual self-assessment for [Your Houseplant Writes Your Performance Review](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f).
 
 ## Run
 
