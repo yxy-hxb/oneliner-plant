@@ -1,3 +1,5 @@
+# The bonsai turns its owner's pruning advice into a performance review.
+# The lone staple shows the owner what a "light trim" feels like.
 from pathlib import Path
 
 
